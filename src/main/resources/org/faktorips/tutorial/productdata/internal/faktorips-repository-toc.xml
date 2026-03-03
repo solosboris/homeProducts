@@ -1,2 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<FaktorIps-TableOfContents productDataVersion="mvn:org.faktorips.tutorial:homeProducts" xmlversion="3.0"/>
+<FaktorIps-TableOfContents productDataVersion="mvn:org.faktorips.tutorial:homeProducts" xmlversion="3.0">
+ <ProductComponent implementationClass="org.faktorips.tutorial.model.home.HomeBaseCoverageType" ipsObjectId="home.HC-BaseCoverage 2026-03" ipsObjectQualifiedName="coverages.HC-BaseCoverage 2026-03" kindId="home.HC-BaseCoverage" versionId="2026-03" xmlResource="org/faktorips/tutorial/productdata/coverages/HC-BaseCoverage 2026-03.ipsproduct"/>
+ <ProductComponent implementationClass="org.faktorips.tutorial.model.home.HomeProduct" ipsObjectId="home.HC-Optional 2026-03" ipsObjectQualifiedName="products.HC-Optional 2026-03" kindId="home.HC-Optional" versionId="2026-03" xmlResource="org/faktorips/tutorial/productdata/products/HC-Optional 2026-03.ipsproduct"/>
+</FaktorIps-TableOfContents>
