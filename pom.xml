@@ -34,10 +34,12 @@
             <groupId>org.faktorips</groupId>
             <artifactId>faktorips-valuetypes</artifactId>
             <version>${faktorips.version}</version>
-        </dependency>
-        
-        
-        
+        </dependency>        
+		<dependency>
+		    <groupId>org.faktorips.tutorial</groupId>
+		    <artifactId>homeModel</artifactId>
+		    <version>1.0</version>
+		</dependency>
     </dependencies>
 
     <build>
@@ -51,6 +53,8 @@
                 <targetPath>productdata</targetPath>
             </resource>
         </resources>
+
+		
 
         <plugins>
             <plugin>
