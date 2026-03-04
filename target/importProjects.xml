@@ -1,0 +1,13 @@
+<project name="importProjects" default="import">
+  <taskdef name="faktorips.build" classname="org.faktorips.devtools.ant.BuildTask" />
+  <taskdef name="faktorips.mavenImport" classname="org.faktorips.devtools.ant.MavenProjectImportTask" />
+  <taskdef name="faktorips.mavenRefresh" classname="org.faktorips.devtools.ant.MavenProjectRefreshTask" />
+  <target name="import">
+    <echo message="Building ${projectName}" />
+    <faktorips.mavenImport dir="${sourcedir}" statusFile="${status.file}" />
+    <faktorips.mavenRefresh updateSnapshots="true" cleanProjects="${fullBuild}"  statusFile="${status.file}"/>
+    <faktorips.build fullBuild="${fullBuild}" ipsOnly="${build.ipsOnly}" statusFile="${status.file}">
+      <EclipseProject name="${projectName}" />
+    </faktorips.build>
+  </target>
+</project>

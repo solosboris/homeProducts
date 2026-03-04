@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ProductCmpt xmlns="http://www.faktorzehn.org" implementationClass="org.faktorips.tutorial.model.home.HomeProduct" productCmptType="home.HomeProduct" runtimeId="home.HC-Optional 2026-03" validFrom="2026-03-03" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.faktorzehn.org https://doc.faktorzehn.org/schema/faktor-ips/26.1/ProductCmpt.xsd" xml:space="preserve">
+<ProductCmpt xmlns="http://www.faktorzehn.org" implementationClass="org.faktorips.tutorial.model.home.HomeProduct" productCmptType="home.HomeProduct" runtimeId="home.HC-Compact 2026-03" validFrom="2026-03-03" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.faktorzehn.org https://doc.faktorzehn.org/schema/faktor-ips/26.1/ProductCmpt.xsd" xml:space="preserve">
  <validTo isNull="true"/>
  <Description locale="en"/>
  <Generation validFrom="2026-03-03"/>
@@ -8,25 +8,23 @@
    <MultiValue>
     <Value>1</Value>
     <Value>2</Value>
-    <Value>4</Value>
-    <Value>12</Value>
    </MultiValue>
   </Value>
  </AttributeValue>
  <AttributeValue attribute="allowedRangeLivingSpace">
-  <Value>2000</Value>
+  <Value>1000</Value>
  </AttributeValue>
  <AttributeValue attribute="allowedRangeSumInsured">
-  <Value>100.00 EUR</Value>
+  <Value>2000000.00 EUR</Value>
  </AttributeValue>
  <AttributeValue attribute="defaultPaymentMode">
   <Value>1</Value>
  </AttributeValue>
  <AttributeValue attribute="productName">
-  <Value>Home Contents Optimal</Value>
+  <Value>HC-Compact</Value>
  </AttributeValue>
  <AttributeValue attribute="proposedSumInsuredPerSqm">
-  <Value>900.00 EUR</Value>
+  <Value>600.00 EUR</Value>
  </AttributeValue>
  <ConfiguredValueSet attribute="paymentMode">
   <ValueSet>
@@ -46,8 +44,8 @@
    </Enum>
   </ValueSet>
  </ConfiguredValueSet>
- <ConfiguredDefault attribute="paymentMode" isNull="true"/>
- <Link association="HomeBaseCoverageType" defaultCardinality="1" maxCardinality="1" minCardinality="1" target="coverages.HC-BaseCoverage 2026-03" targetRuntimeId="home.HC-BaseCoverage 2026-03">
+ <ConfiguredDefault attribute="paymentMode">1</ConfiguredDefault>
+ <Link association="HomeBaseCoverageType" defaultCardinality="1" maxCardinality="1" minCardinality="1" target="coverages.BaseCoverage-Compact 2026-03" targetRuntimeId="home.BasCoverage-Compact 2026-03">
   <Description locale="en"/>
  </Link>
 </ProductCmpt>

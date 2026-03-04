@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<FaktorIps-TableOfContents productDataVersion="mvn:org.faktorips.tutorial:homeProducts" xmlversion="3.0">
+ <ProductComponent implementationClass="org.faktorips.tutorial.model.home.HomeBaseCoverageType" ipsObjectId="home.BasCoverage-Compact 2026-03" ipsObjectQualifiedName="coverages.BaseCoverage-Compact 2026-03" kindId="home.BaseCoverage-Compact" versionId="2026-03" xmlResource="org/faktorips/tutorial/productdata/coverages/BaseCoverage-Compact 2026-03.ipsproduct"/>
+ <ProductComponent implementationClass="org.faktorips.tutorial.model.home.HomeBaseCoverageType" ipsObjectId="home.HC-BaseCoverage 2026-03" ipsObjectQualifiedName="coverages.BaseCoverage-Optimal 2026-03" kindId="home.BaseCoverage-Optimal" versionId="2026-03" xmlResource="org/faktorips/tutorial/productdata/coverages/BaseCoverage-Optimal 2026-03.ipsproduct"/>
+ <ProductComponent implementationClass="org.faktorips.tutorial.model.home.HomeProduct" ipsObjectId="home.HC-Compact 2026-03" ipsObjectQualifiedName="products.HC-Compact 2026-03" kindId="home.HC-Compact" versionId="2026-03" xmlResource="org/faktorips/tutorial/productdata/products/HC-Compact 2026-03.ipsproduct"/>
+ <ProductComponent implementationClass="org.faktorips.tutorial.model.home.HomeProduct" ipsObjectId="home.HC-Optional 2026-03" ipsObjectQualifiedName="products.HC-Optimal 2026-03" kindId="home.HC-Optimal" versionId="2026-03" xmlResource="org/faktorips/tutorial/productdata/products/HC-Optimal 2026-03.ipsproduct"/>
+</FaktorIps-TableOfContents>
