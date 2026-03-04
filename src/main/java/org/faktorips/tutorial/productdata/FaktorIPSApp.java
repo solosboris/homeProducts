@@ -8,7 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 @OpenAPIDefinition(
 	info = @Info(
-		title = "HausratmodellApp",
+		title = "HausratProductsApp",
 		version = "1.0",
 		description = "API documentation"
 	)
@@ -17,7 +17,7 @@ public class FaktorIPSApp {
 
 	public static void main(String[] args) {
 		SpringApplication.run(
-				FaktorIPSApp.class,
+			FaktorIPSApp.class,
 			args
 		);
 	}

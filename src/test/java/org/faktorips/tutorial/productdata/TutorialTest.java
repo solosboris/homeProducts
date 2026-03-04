@@ -16,23 +16,20 @@ import lombok.extern.slf4j.Slf4j;
 @Slf4j
 class TutorialTest {
 
-    private IRuntimeRepository repository;
-    private HomeProduct compactProduct;
+    HomeProduct compactProduct;
 
     @BeforeEach
     void setUp() throws Exception {
-        repository = ClassloaderRuntimeRepository.create(
+    	IRuntimeRepository runtimeRepo = ClassloaderRuntimeRepository.create(
             "org/faktorips/tutorial/productdata/internal/faktorips-repository-toc.xml"
         );
-
-        IProductComponent pc =
-            repository.getProductComponent("home.HC-Compact 2026-03");
-
-        compactProduct = (HomeProduct) pc;
+        IProductComponent prodComponent =
+        	runtimeRepo.getProductComponent("home.HC-Compact 2026-03");
+        compactProduct = (HomeProduct) prodComponent;
     }
 
     @Test
-    void test() {
+    void testCommon() {
     	assertTrue(compactProduct != null);
     	
     	StringBuilder sbl = new StringBuilder();
@@ -43,16 +40,16 @@ class TutorialTest {
         	"\n\tProposed sum insured per sqm:\t" + compactProduct.getProposedSumInsuredPerSqm()
         );
         sbl.append(
-        	"\n\tDefault modes of payment:\t" + compactProduct.getDefaultValuePaymentMode()
+        	"\n\tDefault payment mode:\t" + compactProduct.getDefaultValuePaymentMode()
         );
         sbl.append(
-        	"\n\tAllowed modes of payment:\t" + compactProduct.getAllowedValuesForPaymentMode()
+        	"\n\tAllowed payment modes:\t" + compactProduct.getAllowedValuesForPaymentMode()
         );
         sbl.append(
         	"\n\tValidity from:\t" + compactProduct.getValidFrom()
         );
         sbl.append(
-        	"\n\tRange  living space:\t" + compactProduct.getAllowedRangeLivingSpace()
+        	"\n\tRange living space:\t" + compactProduct.getAllowedRangeLivingSpace()
         );
         sbl.append(
             "\n\tRange sum insured:\t" + compactProduct.getAllowedRangeSumInsured()
@@ -61,7 +58,83 @@ class TutorialTest {
         	"\n\tVersion Id:\t" + compactProduct.getVersionId()
         );
         
-        log.info("{}", sbl);
+        log.info("testCommon\n{}", sbl);
+    }
+
+    @Test
+    void testProductName() {
+    	assertTrue(
+    		("" + compactProduct.getProductName())
+    		.trim()
+    		.equals("HC-Compact")
+    	);
+    	log.info("testProductName");
+    }
+
+    @Test
+    void testProposedSumInsuredPerSqm() {
+    	assertTrue(
+    		("" + compactProduct.getProposedSumInsuredPerSqm())
+    		.trim()
+    		.equals("600.00 EUR")
+    	);
+    	log.info("testProposedSumInsuredPerSqm");
+    }
+
+    @Test
+    void testDefaultValuePaymentMode() {
+    	assertTrue(
+    		compactProduct.getDefaultValuePaymentMode() == 1
+    	);
+    	log.info("testDefaultValuePaymentMode");
+    }
+
+    @Test
+    void testAllowedValuesForPaymentMode() {
+    	assertTrue(
+    		("" + compactProduct.getAllowedValuesForPaymentMode())
+    		.trim()
+    		.equals("[1, 2, 4, 12]")
+    	);
+    	log.info("testAllowedValuesForPaymentMode");
+    }
+
+    @Test
+    void testValidFrom() {
+    	assertTrue(
+    		("" + compactProduct.getValidFrom())
+    		.trim()
+    		.equals("2026-03-03 00:00:00")
+    	);
+    	log.info("testValidFrom");
+    }
+
+    @Test
+    void testAllowedRangeLivingSpace() {
+    	assertTrue(
+    		compactProduct.getAllowedRangeLivingSpace() == 1000
+    	);
+    	log.info("testAllowedRangeLivingSpace");
+    }
+
+    @Test
+    void testAllowedRangeSumInsured() {
+    	assertTrue(
+    		("" + compactProduct.getAllowedRangeSumInsured())
+    		.trim()
+    		.equals("2000000.00 EUR")
+    	);
+    	log.info("testAllowedRangeSumInsured");
+    }
+
+    @Test
+    void testVersionId() {
+    	assertTrue(
+    		("" + compactProduct.getVersionId())
+    		.trim()
+    		.equals("2026-03")
+    	);
+    	log.info("testVersionId");
     }
 
 }
